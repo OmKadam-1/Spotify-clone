@@ -1,0 +1,180 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: rgba(0, 0, 0, 0.804);
+
+}
+
+.nav-bar {
+    height: 70px;
+    width: 1300x;
+    ;
+    border-style: solid;
+    border-color: black;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    background-color: black;
+    justify-content: space-between;
+    position: sticky;
+}
+
+    
+@media (max-width:768px){
+    .nav-bar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+    }
+}
+
+.logo {
+    margin-left: 5px;
+    margin-top: 15px;
+    height: 50px;
+    align-items: center;
+}
+
+.home-img {
+    margin-left: 40px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+    background-color: grey;
+    padding:8px;
+    align-items: center;
+    height: 40px;
+}
+
+.search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+    margin-left: 10px;
+}
+
+.search {
+    height: 50px;
+    width: 300px;
+    border-radius: 40px;
+    text-decoration: white;
+    background-color: rgba(0, 0, 0, 0.269);
+    border-color: white;
+    font-size: 20px;
+}
+
+.premium {
+    color: aliceblue;
+    margin: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    justify-content: space-between;
+}
+.premium-icon{
+    border-radius: 50%;
+}
+.premium,
+.premium-info {
+    margin-left: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.login {
+    margin-left: 350px;
+    margin-top: 15px;
+    margin-right: 5px;
+    align-content: center;
+
+
+}
+
+.button {
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 400px;
+    width: 100px;
+    cursor: pointer;
+    padding-left: 10px;
+    background-color: azure
+    
+
+}
+
+.main-content {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+}
+
+.sub-card1 {
+    height: 1000px;
+    width: 350px;
+    margin-left: 5px;
+    background-color: rgba(0, 0, 0, 0.482);
+    border-radius: 10px;
+}
+.sub-card1-1 {
+    height: 150px;
+    width: 300px;
+    background-color:rgba(0, 0, 0, 0.696);
+    margin-left: 25px;
+    border-radius: 5px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.playlist-button{
+    background-color: white;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+
+}
+.sub-card2{
+    height: 1000px;
+    width: 900px;
+    background-color: rgba(0, 0, 0, 0.482);
+    margin-left: 10px;
+    border-radius: 10px;
+}
+.library{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    margin: 30px;
+
+}
+.sub-library{
+    font-size: 18px;
+    cursor: pointer;
+}
+.trending-info{
+    color: white;
+    margin-left: 20px;
+}
+.cards-container {
+    display: flex;
+    justify-content: space-evenly;
+}
+.song-cards{
+    height: 350px;
+    width: 200px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.song-title{
+    color: white;
+}
+.singer {
+    color:rgb(128, 128, 128);
+    font-size: 17px;
+}
